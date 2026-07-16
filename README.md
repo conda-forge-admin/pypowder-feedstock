@@ -33,14 +33,14 @@ Current release info
 Installing pypowder
 ===================
 
-Installing `pypowder` from the `conda-forge/label/pypowder-dev` channel can be achieved by adding `conda-forge/label/pypowder-dev` to your channels with:
+Installing `pypowder` from the `conda-forge` channel can be achieved by adding `conda-forge` to your channels with:
 
 ```
-conda config --add channels conda-forge/label/pypowder-dev
+conda config --add channels conda-forge
 conda config --set channel_priority strict
 ```
 
-Once the `conda-forge/label/pypowder-dev` channel has been enabled, `pypowder` can be installed with `conda`:
+Once the `conda-forge` channel has been enabled, `pypowder` can be installed with `conda`:
 
 ```
 conda install pypowder
@@ -55,26 +55,26 @@ mamba install pypowder
 It is possible to list all of the versions of `pypowder` available on your platform with `conda`:
 
 ```
-conda search pypowder --channel conda-forge/label/pypowder-dev
+conda search pypowder --channel conda-forge
 ```
 
 or with `mamba`:
 
 ```
-mamba search pypowder --channel conda-forge/label/pypowder-dev
+mamba search pypowder --channel conda-forge
 ```
 
 Alternatively, `mamba repoquery` may provide more information:
 
 ```
 # Search all versions available on your platform:
-mamba repoquery search pypowder --channel conda-forge/label/pypowder-dev
+mamba repoquery search pypowder --channel conda-forge
 
 # List packages depending on `pypowder`:
-mamba repoquery whoneeds pypowder --channel conda-forge/label/pypowder-dev
+mamba repoquery whoneeds pypowder --channel conda-forge
 
 # List dependencies of `pypowder`:
-mamba repoquery depends pypowder --channel conda-forge/label/pypowder-dev
+mamba repoquery depends pypowder --channel conda-forge
 ```
 
 
@@ -146,7 +146,4 @@ Feedstock Maintainers
 
 * [@MaxPelly](https://github.com/MaxPelly/)
 * [@dafda1](https://github.com/dafda1/)
-
-
-<!-- dummy commit to enable rerendering -->
 
