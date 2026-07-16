@@ -3,7 +3,7 @@ About pypowder-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/pypowder-feedstock/blob/main/LICENSE.txt)
 
-Home: https://github.com/MaxPelly/PyPOW
+Home: https://github.com/dafda1/PyPOW
 
 Package license: GPL-3.0-or-later
 
@@ -146,7 +146,4 @@ Feedstock Maintainers
 
 * [@MaxPelly](https://github.com/MaxPelly/)
 * [@dafda1](https://github.com/dafda1/)
-
-
-<!-- dummy commit to enable rerendering -->
 
