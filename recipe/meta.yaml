@@ -36,7 +36,7 @@ test:
     - python {{ python_min }}
 
 about:
-  home: https://github.com/MaxPelly/PyPOW
+  home: https://github.com/dafda1/PyPOW
   summary: Attempt at constructing a set of tools to convert XRDML files to a more usable format.
   license: GPL-3.0-or-later
   license_file: LICENCE
