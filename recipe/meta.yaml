@@ -2,7 +2,7 @@
 
 package:
   name: pypowder
-  version: {{ version }}
+  version: "{{ version }}"
 
 source:
   url: https://pypi.org/packages/source/P/PyPowder/pypowder-{{ version }}.tar.gz
